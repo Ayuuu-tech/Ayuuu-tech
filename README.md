@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Software+Developer+%7C+Backend+%26+Distributed+Systems;Java+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Dart;Designing+systems+that+scale+past+the+happy+path;Goal%3A+build+products+used+by+millions" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Software+Developer+%7C+Backend+%26+System+Design;Java+%C2%B7+Python+%C2%B7+JavaScript;B.Tech+CSE+%40+BMU+%C2%B7+Intern+%40+Enercore;Open+to+SDE+internships+%C2%B7+Summer+2027" alt="typing" />
 
 <br/>
 
@@ -39,17 +39,16 @@
     ├──────────────────────────────────────────────────────────────────────────┤
     │                                                                          │
     │        ▄▄▄▄▄▄▄▄▄▄▄            user ......... Ayushmaan Yadav             │
-    │      ▄█████████████▄          role ......... Software Developer          │
-    │     ███▀         ▀███         host ......... India / UTC+05:30           │
-    │    ███   ▄█████▄   ███        shell ........ zsh · linux                 │
-    │    ███   ███████   ███        editor ....... vs code · neovim            │
-    │    ███   ▀█████▀   ███        core ......... java · typescript · python  │
-    │     ███▄         ▄███         backend ...... nestjs · node · express     │
-    │      ▀█████████████▀          data ......... postgresql · prisma · mongo │
-    │        ▀▀▀▀▀▀▀▀▀▀▀            cloud ........ docker · aws · nginx        │
-    │                               studying ..... dsa · system design         │
-    │    ████ ████ ████ ████        building ..... enercore · smartscan        │
-    │    ████ ████ ████ ████        uptime ....... shipping daily              │
+    │      ▄█████████████▄          role ......... Software Developer Intern   │
+    │     ███▀         ▀███         at ........... Enercore (solar energy)     │
+    │     ███  ▄█████▄  ███         edu .......... B.Tech CSE · BMU · 2028     │
+    │     ███  ███████  ███         core ......... java · python · javascript  │
+    │     ███  ▀█████▀  ███         backend ...... node · express · rest · jwt │
+    │     ███▄         ▄███         data ......... postgresql · redis · spark  │
+    │      ▀█████████████▀          cloud ........ docker · azure · aws · ci/cd│
+    │        ▀▀▀▀▀▀▀▀▀▀▀            studying ..... dsa · system design         │
+    │                               leetcode ..... 200+ solved                 │
+    │   ████ ████ ████ ████         seeking ...... sde internship · 2027       │
     │                                                                          │
     └──────────────────────────────────────────────────────────────────────────┘
 ```
@@ -62,13 +61,12 @@
 
 ### `//` PROFILE
 
-I am a **Software Developer** from India who cares about what happens
-*after* the demo works — correctness under load, clean boundaries, and
-systems that stay maintainable at scale.
+I'm a **Software Developer** and B.Tech CSE student at BML Munjal University,
+currently a **Software Developer Intern at Enercore**, building a solar
+monitoring and B2B marketplace platform.
 
-I spend my time in backend engineering and system design, writing Java
-and TypeScript, sharpening DSA daily, and shipping production platforms
-end to end — schema, API, infrastructure, and interface.
+I build backend-heavy products end to end — schema, API, deployment and
+interface — and I'm sharpening **DSA (200+ LeetCode)** and **system design**.
 
 </td>
 <td width="50%" valign="top">
@@ -78,9 +76,8 @@ end to end — schema, API, infrastructure, and interface.
 > **Become a world-class Software Engineer and build scalable products
 > used by millions.**
 
-Every project is chosen as a rep toward that: real users, real data,
-real deployment. Not tutorials — production workloads with monitoring,
-auth, payments, and uptime that actually matters.
+Every project is a rep toward that: real users, real data, real
+deployment — auth, concurrency, monitoring and uptime that actually matter.
 
 </td>
 </tr>
@@ -111,7 +108,7 @@ auth, payments, and uptime that actually matters.
 
 <img src="https://img.shields.io/badge/02-050A14?style=for-the-badge&labelColor=050A14&color=38BDF8" alt="" /><br/>
 **BACKEND ENGINEERING**<br/>
-<sub>NestJS · Node · Prisma<br/>REST · JWT · Postgres</sub>
+<sub>Node · Express · Prisma<br/>REST · JWT · Postgres</sub>
 
 </td>
 <td align="center" width="25%">
@@ -125,7 +122,7 @@ auth, payments, and uptime that actually matters.
 
 <img src="https://img.shields.io/badge/04-050A14?style=for-the-badge&labelColor=050A14&color=60A5FA" alt="" /><br/>
 **CLOUD & AI**<br/>
-<sub>Docker · AWS · CI/CD<br/>LLM-backed features</sub>
+<sub>Docker · Azure · AWS<br/>CI/CD · Spark</sub>
 
 </td>
 </tr>
@@ -146,7 +143,7 @@ auth, payments, and uptime that actually matters.
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,dart&theme=dark" height="52" alt="languages" />
+<img src="https://skillicons.dev/icons?i=java,python,js,dart&theme=dark" height="52" alt="languages" />
 <img src="https://img.shields.io/badge/SQL-050A14?style=for-the-badge&logo=postgresql&logoColor=22D3EE&labelColor=050A14&color=050A14" height="52" alt="SQL" />
 
 </td></tr>
@@ -161,7 +158,7 @@ auth, payments, and uptime that actually matters.
 
 **BACKEND**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma&theme=dark" height="52" alt="backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma&theme=dark" height="52" alt="backend" />
 <img src="https://img.shields.io/badge/REST-050A14?style=for-the-badge&logo=fastapi&logoColor=22D3EE&labelColor=050A14&color=050A14" height="52" alt="REST" />
 <img src="https://img.shields.io/badge/JWT-050A14?style=for-the-badge&logo=jsonwebtokens&logoColor=22D3EE&labelColor=050A14&color=050A14" height="52" alt="JWT" />
 
@@ -200,27 +197,15 @@ auth, payments, and uptime that actually matters.
 <br/>
 
 <table width="900">
-<tr>
-<td width="50%"><img src="assets/project-enercore.svg" width="100%" alt="Enercore" /></td>
-<td width="50%"><img src="assets/project-smartscan.svg" width="100%" alt="SmartScan" /></td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/project-laundrybuddy.svg" width="100%" alt="Laundry Buddy" /></td>
-<td width="50%" valign="middle" align="center">
-
-**`ENERCORE`** — production solar intelligence: live telemetry ingestion,
-analytics, payments and an admin control plane, on Flutter + NestJS +
-Prisma + PostgreSQL, containerised with Docker.
-
-**`SMARTSCAN`** — AI card scanner turning captured images into structured,
-queryable contact records through an OCR pipeline.
-
-**[`LAUNDRY BUDDY`](https://github.com/Ayuuu-tech/Laundary-Buddy)** — end-to-end laundry SaaS with JWT auth,
-role-based access and order lifecycle management.
-
-</td>
-</tr>
+<tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th></tr>
+<tr><td><b>HAAS</b><br/><sub>Hostel Allocation System</sub></td><td>Role-based allocation for 8 hostels / 204 rooms · race-safe live booking with row-level locks · rotating refresh tokens · 335 automated tests</td><td><sub>Next.js · NestJS · PostgreSQL · Socket.io</sub></td></tr>
+<tr><td><b>Solar Forecasting &amp; Fault Detection</b></td><td>Spark pipeline on 3 live solar plants · 1-hour forecast MAE 3.46 kW (R² 0.931) · 100% injected faults caught, 0 false alerts · auto-retraining</td><td><sub>PySpark · HDFS · XGBoost · FastAPI</sub></td></tr>
+<tr><td><b>ChatMap</b><br/><sub>in progress</sub></td><td>Chat &amp; voice assistant (English, Hinglish, Hindi) that drives a live world map · search, nearby places, directions</td><td><sub>Next.js · MapLibre · Gemini</sub></td></tr>
+<tr><td><b><a href="https://github.com/Ayuuu-tech/Laundary-Buddy">Laundry Buddy</a></b></td><td>Live laundry management for college hostels · OTP + Google OAuth · live order tracking · web push</td><td><sub>Node · Express · PostgreSQL</sub></td></tr>
+<tr><td><b><a href="https://github.com/Ayuuu-tech/Table-mint">Table Mint</a></b></td><td>Restaurant POS SaaS · real-time kitchen display · split bills · Razorpay subscriptions</td><td><sub>Next.js · Express · MongoDB · Socket.io</sub></td></tr>
+<tr><td><b>SmartScan</b></td><td>Encrypted card wallet, live on Google Play · on-device AES-256-GCM vault · 8 Cloud Functions</td><td><sub>Flutter · Firebase</sub></td></tr>
 </table>
+
 
 <br/>
 
@@ -280,39 +265,22 @@ role-based access and order lifecycle management.
 
 <table align="center" width="900">
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 ### `//` EXPERIENCE
 
 ```
-●  NOW      Solo engineering — Enercore
-│           Production solar intelligence platform.
-│           Flutter · NestJS · Prisma · PostgreSQL · Docker
+●  NOW      Software Developer Intern — Enercore · Jun 2026 – present
+│           Solar monitoring & B2B platform · SmartScan wallet
+│           PostgreSQL · Prisma · Flutter · Azure · GitHub Actions
 │
-●  RECENT   SmartScan — AI card scanner
-│           OCR pipeline, structured extraction, mobile client.
+●  2025–26  Web Developer (Part-time) — Bridgehut Promotions
+│           3 full-stack apps · REST APIs · Redis caching
 │
-●  EARLIER  Laundry Buddy — SaaS backend
-│           Node · Express · JWT · role-based access.
+●  LEAD     Vice President — NSS, BML Munjal University
+│           200+ volunteers · 50+ initiatives
 │
-●  BASE     Fundamentals
-            Java, DSA, databases, Linux, Git workflows.
-```
-
-</td>
-<td width="50%" valign="top">
-
-### `//` LEARNING PATH
-
-```
-[██████████] Java · OOP · Collections
-[█████████░] REST API design · Auth
-[█████████░] PostgreSQL · Prisma · modelling
-[████████░░] Docker · CI/CD pipelines
-[███████░░░] DSA · problem solving
-[██████░░░░] System design at scale
-[█████░░░░░] AWS · cloud architecture
-[████░░░░░░] AI / LLM integrations
+●  BASE     B.Tech CSE — BML Munjal University · 2024–2028
 ```
 
 </td>
