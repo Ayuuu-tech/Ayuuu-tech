@@ -24,11 +24,12 @@
 
 <table width="900">
 <tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th></tr>
-<tr><td><b>HAAS</b><br/><sub>Hostel Allocation System</sub></td><td>Role-based allocation for 8 hostels / 204 rooms · race-safe live booking with row-level locks · rotating refresh tokens · 335 automated tests</td><td><sub>Next.js · NestJS · PostgreSQL · Socket.io</sub></td></tr>
-<tr><td><b>Solar Forecasting &amp; Fault Detection</b></td><td>Spark pipeline on 3 live solar plants · 1-hour forecast MAE 3.46 kW (R² 0.931) · 100% injected faults caught, 0 false alerts · auto-retraining</td><td><sub>PySpark · HDFS · XGBoost · FastAPI</sub></td></tr>
-<tr><td><b>ChatMap</b><br/><sub>in progress</sub></td><td>Chat &amp; voice assistant (English, Hinglish, Hindi) that drives a live world map · search, nearby places, directions</td><td><sub>Next.js · MapLibre · Gemini</sub></td></tr>
+<tr><td><b><a href="https://github.com/Ayuuu-tech/Hostel-Allocation">HAAS</a></b><br/><sub>Hostel Allocation System</sub></td><td>Role-based allocation for 8 hostels / 204 rooms · race-safe live booking with row-level locks · rotating refresh tokens · 335 automated tests</td><td><sub>Next.js · NestJS · PostgreSQL · Socket.io</sub></td></tr>
+<tr><td><b><a href="https://github.com/Ayuuu-tech/Solar-Prediction-and-Fault-Detection">Solar Forecasting &amp; Fault Detection</a></b></td><td>Spark pipeline on 3 live solar plants · 1-hour forecast MAE 3.46 kW (R² 0.931) · 100% injected faults caught, 0 false alerts · auto-retraining</td><td><sub>PySpark · HDFS · XGBoost · FastAPI</sub></td></tr>
+<tr><td><b><a href="https://github.com/Ayuuu-tech/ChatMap">ChatMap</a></b><br/><sub>in progress</sub></td><td>Chat &amp; voice assistant (English, Hinglish, Hindi) that drives a live world map · search, nearby places, directions</td><td><sub>Next.js · MapLibre · Gemini</sub></td></tr>
 <tr><td><b><a href="https://github.com/Ayuuu-tech/Laundary-Buddy">Laundry Buddy</a></b></td><td>Live laundry management for college hostels · OTP + Google OAuth · live order tracking · web push</td><td><sub>Node · Express · PostgreSQL</sub></td></tr>
 <tr><td><b><a href="https://github.com/Ayuuu-tech/Table-mint">Table Mint</a></b></td><td>Restaurant POS SaaS · real-time kitchen display · split bills · Razorpay subscriptions</td><td><sub>Next.js · Express · MongoDB · Socket.io</sub></td></tr>
+<tr><td><b><a href="https://github.com/Ayuuu-tech/CRM">AegisAI</a></b></td><td>AI-agent operating system for businesses · offline voice CEO (Whisper + Piper, Hindi/Hinglish) · department agents · proactive alerts</td><td><sub>Electron · TypeScript · LLMs</sub></td></tr>
 <tr><td><b>SmartScan</b></td><td>Encrypted card wallet, live on Google Play · on-device AES-256-GCM vault · 8 Cloud Functions</td><td><sub>Flutter · Firebase</sub></td></tr>
 </table>
 
