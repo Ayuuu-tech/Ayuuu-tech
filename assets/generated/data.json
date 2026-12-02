@@ -2,59 +2,59 @@
   "createdAt": "2024-08-25T08:19:11.000Z",
   "followers": 10,
   "following": 13,
-  "commits": 1788,
+  "commits": 1801,
   "prs": 0,
   "mergedPrs": 0,
   "issues": 0,
-  "repoCount": 21,
-  "stars": 55,
+  "repoCount": 13,
+  "stars": 21,
   "forks": 1,
   "languages": [
     {
       "name": "JavaScript",
-      "size": 5.636714809588777,
+      "size": 3.9709428027322042,
       "color": "#f1e05a"
     },
     {
+      "name": "TypeScript",
+      "size": 3.6768601073020966,
+      "color": "#3178c6"
+    },
+    {
       "name": "Python",
-      "size": 3.5007252206027646,
+      "size": 2.404409444835825,
       "color": "#3572A5"
     },
     {
       "name": "HTML",
-      "size": 3.043581786422525,
+      "size": 1.1657594689185318,
       "color": "#e34c26"
     },
     {
-      "name": "CSS",
-      "size": 1.7752190450229823,
-      "color": "#663399"
-    },
-    {
-      "name": "C",
-      "size": 1,
-      "color": "#555555"
-    },
-    {
-      "name": "TypeScript",
-      "size": 0.9847407635442363,
-      "color": "#3178c6"
-    },
-    {
       "name": "Java",
-      "size": 0.7679283433556583,
+      "size": 0.785785742468945,
       "color": "#b07219"
     },
     {
+      "name": "CSS",
+      "size": 0.6517125258886887,
+      "color": "#663399"
+    },
+    {
       "name": "Shell",
-      "size": 0.28490193087748183,
+      "size": 0.3076445027261143,
       "color": "#89e051"
     },
     {
+      "name": "PLpgSQL",
+      "size": 0.02890557194901324,
+      "color": "#336790"
+    },
+    {
       "name": "Dockerfile",
-      "size": 0.00618810058557402,
+      "size": 0.007979833178581036,
       "color": "#384d54"
     }
   ],
-  "cachedAt": "2026-12-01T02:04:37.801Z"
+  "cachedAt": "2026-12-02T02:31:04.009Z"
 }
