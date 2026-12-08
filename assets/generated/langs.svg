@@ -33,9 +33,9 @@
     <g clip-path="url(#langclip)">
     <rect x="26.0" y="70" width="247.0" height="14" fill="#f1e05a" opacity="0.9"/>
     <rect x="273.0" y="70" width="228.7" height="14" fill="#3178c6" opacity="0.9"/>
-    <rect x="501.6" y="70" width="145.9" height="14" fill="#3572A5" opacity="0.9"/>
-    <rect x="647.5" y="70" width="72.5" height="14" fill="#e34c26" opacity="0.9"/>
-    <rect x="720.0" y="70" width="52.5" height="14" fill="#b07219" opacity="0.9"/>
+    <rect x="501.6" y="70" width="145.3" height="14" fill="#3572A5" opacity="0.9"/>
+    <rect x="646.9" y="70" width="72.5" height="14" fill="#e34c26" opacity="0.9"/>
+    <rect x="719.4" y="70" width="53.1" height="14" fill="#b07219" opacity="0.9"/>
     <rect x="772.5" y="70" width="40.5" height="14" fill="#663399" opacity="0.9"/>
     <rect x="813.1" y="70" width="19.1" height="14" fill="#89e051" opacity="0.9"/>
     <rect x="832.2" y="70" width="2.0" height="14" fill="#336790" opacity="0.9"/>
@@ -62,10 +62,10 @@
     <g opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.100;0.250" dur="2s" begin="0s" fill="freeze"/>
       <circle cx="31" cy="159" r="5" fill="#3572A5"/>
       <text x="44" y="163" font-size="12.5" fill="#e2e8f0">Python</text>
-      <text x="366" y="163" text-anchor="end" font-size="12.5" fill="#22d3ee">18.1%</text>
+      <text x="366" y="163" text-anchor="end" font-size="12.5" fill="#22d3ee">18.0%</text>
       <rect x="44" y="170" width="322" height="4" rx="2" fill="#0ea5e9" fill-opacity="0.12"/>
-      <rect x="44" y="170" width="61.4" height="4" rx="2" fill="#3572A5" opacity="0.85">
-        <animate attributeName="width" values="0;0;61.4;61.4" keyTimes="0;0.100;0.450;1" dur="2s" begin="0s" fill="freeze"/>
+      <rect x="44" y="170" width="61.1" height="4" rx="2" fill="#3572A5" opacity="0.85">
+        <animate attributeName="width" values="0;0;61.1;61.1" keyTimes="0;0.100;0.450;1" dur="2s" begin="0s" fill="freeze"/>
       </rect>
     </g>
     <g opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.150;0.300" dur="2s" begin="0s" fill="freeze"/>
@@ -80,10 +80,10 @@
     <g opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.200;0.350" dur="2s" begin="0s" fill="freeze"/>
       <circle cx="31" cy="201" r="5" fill="#b07219"/>
       <text x="44" y="205" font-size="12.5" fill="#e2e8f0">Java</text>
-      <text x="366" y="205" text-anchor="end" font-size="12.5" fill="#22d3ee">6.5%</text>
+      <text x="366" y="205" text-anchor="end" font-size="12.5" fill="#22d3ee">6.6%</text>
       <rect x="44" y="212" width="322" height="4" rx="2" fill="#0ea5e9" fill-opacity="0.12"/>
-      <rect x="44" y="212" width="22.1" height="4" rx="2" fill="#b07219" opacity="0.85">
-        <animate attributeName="width" values="0;0;22.1;22.1" keyTimes="0;0.200;0.550;1" dur="2s" begin="0s" fill="freeze"/>
+      <rect x="44" y="212" width="22.4" height="4" rx="2" fill="#b07219" opacity="0.85">
+        <animate attributeName="width" values="0;0;22.4;22.4" keyTimes="0;0.200;0.550;1" dur="2s" begin="0s" fill="freeze"/>
       </rect>
     </g>
     <g opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.250;0.400" dur="2s" begin="0s" fill="freeze"/>
